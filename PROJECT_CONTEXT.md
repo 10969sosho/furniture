@@ -4,10 +4,20 @@ Premium furniture and interior digital showroom for SinarIndahTeknik. The visual
 
 ## Status
 
+- Live: https://furniture.solusisurabaya.com
 - Initial implementation complete
 - Homepage, collection routes, product detail routes, About, and Contact are implemented
 - Product imagery currently uses remote Unsplash images for prototype purposes
-- Production domain and contact details still need to be replaced with client values
+- Contact details (phone, email, showroom address) still need to be replaced with client values
+
+## Deployment
+
+- GitHub: https://github.com/10969sosho/furniture.git (`main`)
+- Server: SSH `alurelab` → clon repo at `/home/alurelab/repositories/furniture` (pull/main)
+- Runtime: `next start` on `localhost:3001` via nohup (log: `~/logs/furniture.log`)
+- Domain `~/furniture.solusisurabaya.com/.htaccess` proxies to `localhost:3001`
+- Default cPanel `.htaccess` backed up at `/tmp/furniture-backup/`
+- Update flow: push lokal → `cd ~/repositories/furniture && git pull origin main && npm ci && npm run build` → restart `next start`
 
 ## Stack
 
