@@ -6,7 +6,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 
 const rooms = [
-  { name: 'Living Room', photo: 'photo-1600210492486-724fe5c67fb0' },
+  { name: 'Living Room', photo: 'photo-1501127122-f385ca6ddd9d' },
   { name: 'Dining Room', photo: 'photo-1618220179428-22790b461013' },
   { name: 'Bedroom', photo: 'photo-1616486338812-3dadae4b4ace' },
   { name: 'Office', photo: 'photo-1497366811353-6870744d04b2' },
@@ -14,15 +14,15 @@ const rooms = [
 ];
 
 const materialCards = [
-  { title: 'Natural Wood', description: 'Warm textures and enduring character.', photo: 'photo-1600607687920-4e2a09cf159d' },
-  { title: 'Metal', description: 'Refined finishes with architectural presence.', photo: 'photo-1519710164239-da123dc03ef4' },
-  { title: 'Textile', description: 'Softness designed for everyday living.', photo: 'photo-1555041469-a586c61ea9bc' }
+  { title: 'Natural Wood', description: 'Warm textures and enduring character.', photo: 'photo-1615874959474-d609969a20ed' },
+  { title: 'Metal', description: 'Refined finishes with architectural presence.', photo: 'photo-1595514535415-dae8580c416c' },
+  { title: 'Textile', description: 'Softness designed for everyday living.', photo: 'photo-1507652313519-d4e9174996dd' }
 ];
 
 const img = (id: string, width = 1600, height = 1200) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&h=${height}&q=85`;
 
 function Hero() {
-  return <section className="hero"><Image src={img('photo-1600607687939-ce8a6c25118c', 2400, 1800)} alt="Warm contemporary interior with refined furniture" fill priority sizes="100vw" className="hero-image" /><div className="hero-shade" /><div className="hero-content shell"><span className="eyebrow hero-eyebrow">The new collection</span><h1>Furniture made<br /><em>for refined spaces.</em></h1><div className="hero-actions"><Link href="/collections/furniture" className="button button-light">Explore collection <Arrow size={16} /></Link><Link href="/about" className="hero-story">Discover our story <Arrow size={15} /></Link></div></div><div className="hero-caption">01 <span /> A study in natural materials</div></section>;
+  return <section className="hero"><Image src={img('photo-1616486029423-aaa4789e8c9a', 2400, 1800)} alt="Warm contemporary interior with refined furniture" fill priority sizes="100vw" className="hero-image" /><div className="hero-shade" /><div className="hero-content shell"><span className="eyebrow hero-eyebrow">The new collection</span><h1>Furniture made<br /><em>for refined spaces.</em></h1><div className="hero-actions"><Link href="/collections/furniture" className="button button-light">Explore collection <Arrow size={16} /></Link><Link href="/about" className="hero-story">Discover our story <Arrow size={15} /></Link></div></div><div className="hero-caption">01 <span /> A study in natural materials</div></section>;
 }
 
 function CategoryGrid() {
@@ -34,7 +34,7 @@ function FeaturedProducts() {
 }
 
 function BrandStory() {
-  return <section className="section shell story-section"><div className="story-image"><Image src={img('photo-1600210492486-724fe5c67fb0', 1400, 1750)} alt="Sunlit living room with layered natural materials" fill sizes="(max-width: 768px) 100vw, 52vw" /></div><Reveal className="story-copy"><span className="eyebrow">Our philosophy</span><h2>Designed with<br /><em>intention.</em></h2><p>SinarIndahTeknik brings together timeless forms, natural materials, and thoughtful craftsmanship to create pieces that belong naturally in contemporary spaces.</p><Link href="/about" className="text-link">Our story <Arrow size={15} /></Link></Reveal></section>;
+  return <section className="section shell story-section"><div className="story-image"><Image src={img('photo-1538688525198-9b88f6f53126', 1400, 1750)} alt="Sunlit living room with layered natural materials" fill sizes="(max-width: 768px) 100vw, 52vw" /></div><Reveal className="story-copy"><span className="eyebrow">Our philosophy</span><h2>Designed with<br /><em>intention.</em></h2><p>SinarIndahTeknik brings together timeless forms, natural materials, and thoughtful craftsmanship to create pieces that belong naturally in contemporary spaces.</p><Link href="/about" className="text-link">Our story <Arrow size={15} /></Link></Reveal></section>;
 }
 
 function Materials() {
@@ -42,7 +42,7 @@ function Materials() {
 }
 
 function Inspiration() {
-  return <section className="inspiration"><Image src={img('photo-1600566753086-00f18fb6b3ea', 2400, 1600)} alt="Architectural dining space with soft evening light" fill sizes="100vw" /><div className="inspiration-overlay" /><Reveal className="inspiration-content"><span className="eyebrow">The Sinar edit</span><h2>Spaces tell<br /><em>stories.</em></h2><Link href="/about" className="button button-light">View inspiration <Arrow size={16} /></Link></Reveal></section>;
+  return <section className="inspiration"><Image src={img('photo-1600585152220-90363fe7e115', 2400, 1600)} alt="Architectural dining space with soft evening light" fill sizes="100vw" /><div className="inspiration-overlay" /><Reveal className="inspiration-content"><span className="eyebrow">The Sinar edit</span><h2>Spaces tell<br /><em>stories.</em></h2><Link href="/about" className="button button-light">View inspiration <Arrow size={16} /></Link></Reveal></section>;
 }
 
 function Rooms() {
